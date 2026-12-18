@@ -1,6 +1,35 @@
 # EduEasy — Education SaaS starter
 
 EduEasy is a React + Django REST Framework learning platform starter. It currently includes student/teacher accounts, course and note APIs, quiz APIs, and the next commercial architecture layer: institution workspaces with memberships and subscription-plan metadata.
+A full-stack educational management platform designed to simplify educational administration and learning management.
+
+Live Demo
+
+Visit EduEasy: https://edueasy.pages.dev/
+
+Technologies Used
+
+Frontend: React + Vite
+
+Backend: Python + Django
+
+Database: PostgreSQL (Neon)
+
+Deployment: Cloudflare Pages and Abasthan
+
+Features
+
+User registration and login
+
+Dashboard
+
+Online deployment
+
+Database integration
+
+Project Status
+
+Live Demo Available
 
 ## Commercial product architecture
 
